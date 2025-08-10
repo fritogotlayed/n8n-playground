@@ -1,0 +1,49 @@
+# OS / Editor junk
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+.idea/
+.vscode/
+
+# Environment & secrets
+.env
+.env.*
+*.env
+.envrc
+pass.txt
+api-key.txt
+*.key
+*.pem
+*.p12
+*.pfx
+
+# Logs & runtime files
+logs/
+*.log
+*.log.*
+*.out
+*.err
+
+# Node / package artifacts (in case local tooling/scripts are added)
+node_modules/
+coverage/
+.npm/
+
+# Python virtual envs (if any local scripts)
+.venv/
+venv/
+
+# Docker / Compose
+# Local Postgres data directory (mounted volume)
+db-data/
+# Optional local overrides
+docker-compose.override.yml
+
+# Backups / temp
+*.bak
+*.tmp
+*.temp
+*.swp
+*.sublime-*
